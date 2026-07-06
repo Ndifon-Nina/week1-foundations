@@ -1,0 +1,20 @@
+[
+    {
+        "title": "learning python",
+        "category": "Tech",
+        "wordcount": 500,
+        "date": "2020-01-01"
+    },
+    {
+        "title": "healthy living",
+        "category":"health",
+        "wordcount": 600,
+        "date":"2020-01-02"
+    },
+    {
+        "title":"learning javascript",
+        "category":"Tech",
+        "wordcount": 300,
+        "date":"2020-01-03"
+    }
+]
